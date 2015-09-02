@@ -1,1 +1,1 @@
-Welcome to the NLog.Windows.Forms wiki!
+See [the NLog wiki](https://github.com/NLog/NLog/wiki/Targets#nlogwindowsforms-package-)
