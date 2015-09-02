@@ -16,17 +16,26 @@ Supported in .NET
           formName="String"
           width="Integer"
           useDefaultRowColoringRules="Boolean">
-    <word-coloring backgroundColor="String" fontColor="String" ignoreCase="Boolean"
-                regex="String" style="Enum" text="String"
-                wholeWords="Boolean"/><!-- repeated -->
-    <row-coloring backgroundColor="String" condition="Condition" fontColor="String"
-               style="Enum"/><!-- repeated -->
+
+<!-- repeated word-colorings -->
+    <word-coloring backgroundColor="String" 
+                   fontColor="String" ignoreCase="Boolean"
+                   regex="String" 
+                   style="Enum" 
+                   text="String"
+                   wholeWords="Boolean"/>
+
+<!-- repeated row-colorings-->
+    <row-coloring backgroundColor="String" 
+                  condition="Condition" 
+                 fontColor="String"
+                 style="Enum"/>
   </target>
 </targets>
 ```
 Read more about using the [Configuration File](Configuration-file).
 ##Parameters
-#¤#General Options
+###General Options
 _name_ - Name of the target.
 ###Layout Options
 _layout_ - Layout used to format log messages. Required. Default: ${longdate}|${level:uppercase=true}|${logger}|${message}
