@@ -38,10 +38,10 @@ Read more about using the [Configuration File](Configuration-file).
 ###General Options
 _name_ - Name of the target.
 ###Layout Options
-_layout_ - Layout used to format log messages. Required. Default: ${longdate}|${level:uppercase=true}|${logger}|${message}
+_layout_ - Layout used to format log messages. Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message}`
 ###Form Options
 _height_ - Initial height of the form with rich text box.  
-This parameter is ignored when logging to existing form control.   
+_This parameter is ignored when logging to existing form control._ 
 
 _autoScroll_ - Indicates whether scroll bar will be moved automatically to show most recent log entries.  
 
@@ -51,15 +51,15 @@ After exceeding the maximum number, first line will be deleted.
 _showMinimized_ - Indicates whether the created form will be initially minimized.  
 This parameter is ignored when logging to existing form control.  
 
-_toolWindow_ - Indicates whether the created window will be a tool window. Default: True  
-This parameter is ignored when logging to existing form control. Tool windows have thin border, and do not show up in the task bar.  
+_toolWindow_ - Indicates whether the created window will be a tool window. Default: `true`  
+_This parameter is ignored when logging to existing form control. Tool windows have thin border, and do not show up in the task bar._
 
 _controlName_ - Name of RichTextBox to which Nlog will write.
 
 _formName_ - Name of the Form on which the control is located. If there is no open form of a specified name then NLog will create a new one.
 
 _width_ - Initial width of the form with rich text box.  
-This parameter is ignored when logging to existing form control.  
+_This parameter is ignored when logging to existing form control._
 
 ###Highlighting Options
 _wordColoringRules_ - The word highlighting rules. Collection  
