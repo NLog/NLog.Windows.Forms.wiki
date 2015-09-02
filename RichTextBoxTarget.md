@@ -33,37 +33,17 @@ _layout_ - Layout used to format log messages. Required. Default: ${longdate}|${
 ###Form Options
 _height_ - Initial height of the form with rich text box.  
 This parameter is ignored when logging to existing form control.   
-> This parameter is not supported in:
-> * NLog v1.0 for .NET Framework 1.0
-> * NLog v1.0 for .NET Framework 1.1
-> * NLog v1.0 for .NET Framework 2.0
 
 _autoScroll_ - Indicates whether scroll bar will be moved automatically to show most recent log entries.  
-> This parameter is not supported in:
-> * NLog v1.0 for .NET Framework 1.0
-> * NLog v1.0 for .NET Framework 1.1
-> * NLog v1.0 for .NET Framework 2.0
 
 _maxLines_ - Maximum number of lines the rich text box will store (or 0 to disable this feature).  
 After exceeding the maximum number, first line will be deleted.  
-> This parameter is not supported in:
-> * NLog v1.0 for .NET Framework 1.0
-> * NLog v1.0 for .NET Framework 1.1
-> * NLog v1.0 for .NET Framework 2.0
 
 _showMinimized_ - Indicates whether the created form will be initially minimized.  
 This parameter is ignored when logging to existing form control.  
-> This parameter is not supported in:
-> * NLog v1.0 for .NET Framework 1.0
-> * NLog v1.0 for .NET Framework 1.1
-> * NLog v1.0 for .NET Framework 2.0
 
 _toolWindow_ - Indicates whether the created window will be a tool window. Default: True  
 This parameter is ignored when logging to existing form control. Tool windows have thin border, and do not show up in the task bar.  
-> This parameter is not supported in:
-> * NLog v1.0 for .NET Framework 1.0
-> * NLog v1.0 for .NET Framework 1.1
-> * NLog v1.0 for .NET Framework 2.0
 
 _controlName_ - Name of RichTextBox to which Nlog will write.
 
@@ -71,10 +51,6 @@ _formName_ - Name of the Form on which the control is located. If there is no op
 
 _width_ - Initial width of the form with rich text box.  
 This parameter is ignored when logging to existing form control.  
-> This parameter is not supported in:
-> * NLog v1.0 for .NET Framework 1.0
-> * NLog v1.0 for .NET Framework 1.1
-> * NLog v1.0 for .NET Framework 2.0
 
 ###Highlighting Options
 _wordColoringRules_ - The word highlighting rules. Collection  
