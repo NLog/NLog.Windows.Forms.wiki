@@ -1,1 +1,2 @@
-See [the NLog wiki](https://github.com/NLog/NLog/wiki/Targets#nlogwindowsforms-package-)
+Welcome!
+
