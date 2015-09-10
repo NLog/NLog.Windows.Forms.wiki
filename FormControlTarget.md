@@ -12,7 +12,7 @@ Supported in .NET
           formName="String" />
 </targets>
 ```
-Read more about using the [Configuration File](Configuration-file).
+Read more about using the [Configuration File](https://github.com/NLog/NLog/wiki/Configuration-file).
 ##Parameters
 ###General Options
 _name_ - Name of the target.
