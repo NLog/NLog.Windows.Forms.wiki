@@ -15,7 +15,10 @@ Supported in .NET
           controlName="String"
           formName="String"
           width="Integer"
-          useDefaultRowColoringRules="Boolean">
+          useDefaultRowColoringRules="Boolean"
+          allowAccessoryFormCreation="Boolean"
+          messageRetention="Enum"
+>
 
 <!-- repeated word-colorings -->
     <word-coloring backgroundColor="String" 
@@ -60,6 +63,17 @@ _formName_ - Name of the Form on which the control is located. If there is no op
 
 _width_ - Initial width of the form with rich text box.  
 _This parameter is ignored when logging to existing form control._
+
+_allowAccessoryFormCreation_ - Indicates whether to create a new window if existing form control is not found (introduced in NLog.Windows.Forms 4.1). Default: `true`  
+  * If set to `true` and no control matching specified `formName` and `controlName` combination is found during target initialization then a new window with a RichTextBox is created. Window parameters are governed by `width`, `height`, `toolWindow` and `showMinimized` options. If matching control is found during `RichTextBoxTarget.ReInitializeAllTextboxes(form)` call, created window is destroyed and logging continues into newly found control.  
+  * If set to `false` no log messages are shown unless the matching control is found during target initialization or `RichTextBoxTarget.ReInitializeAllTextboxes(form)` call.   
+
+_messageRetention_ - Determines what happens with the log messages that were issued when no target is attached or when switching to another control (introduced in NLog.Windows.Forms 4.1). Default: `None`. Possible values:
+  * _None_ - Just skip logging events when no target control attached. Only new messages would be sent to rich text box after attachment. No additional resources are spent on this.
+  * _OnlyMissed_ - Store logging events only during periods when no target control attached. Only these messages would be sent to new rich text box after attachment. Messages that were sent to previous textbox are not stored and would not be shown. Number of events stored is limited by `maxLines` option.
+  * _All_ - Store all events in an internal queue. After attaching to a new control all the stored messages would be repeated in it, including messages that were sent to previous textbox. Number of events stored is limited by `maxLines` option.   
+
+_Note that all values except_ `None` _require_ `maxLines` _option to be set to a non-zero value._
 
 ###Highlighting Options
 _wordColoringRules_ - The word highlighting rules. Collection  
