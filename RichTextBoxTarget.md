@@ -1,7 +1,9 @@
 Log text a Rich Text Box control in an existing or new form. 
 
 Supported in .NET
-##Configuration Syntax
+
+## Configuration Syntax
+
 ```xml
 <targets>
   <target xsi:type="RichTextBox"
@@ -37,17 +39,20 @@ Supported in .NET
   </target>
 </targets>
 ```
+
 Read more about using the [Configuration File](https://github.com/NLog/NLog/wiki/Configuration-file).
-##Parameters
-###General Options
+
+## Parameters
+### General Options
 _name_ - Name of the target.
-###Layout Options
+### Layout Options
 _layout_ - Layout used to format log messages. Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message}`
 
 _supportLinks_ - Indicates whether results of [`${rtb-link}`](https://github.com/NLog/NLog.Windows.Forms/wiki/RTB-Link-Layout-Renderer) layout renderer would work as links (introduced in NLog.Windows.Forms 4.2). Default: `false`.  
 Set to `true` and use `${rtb-link}` layout renderer to add links to log messages in the attached control. Setup link click handler via `RichTextBoxTarget.LinkClicked` event. Use `RichTextBoxTarget.GetTargetByControl(RichTextBox control)` static method to access a target attached to a specific RichTextBox control.  
 _Note that setting_ `supportLinks` _to_ `true` _would set target control's_ [`DetectUrls`](https://msdn.microsoft.com/en-us/library/system.windows.forms.richtextbox.detecturls(v=vs.110).aspx) _property to_ `false`.
-###Form Options
+
+### Form Options
 _height_ - Initial height of the form with rich text box.  
 _This parameter is ignored when logging to existing form control._ 
 
@@ -80,7 +85,8 @@ _messageRetention_ - Determines what happens with the log messages that were iss
 
 _Note that all values except_ `None` _require_ `maxLines` _option to be set to a non-zero value._
 
-###Highlighting Options
+### Highlighting Options
+
 _wordColoringRules_ - The word highlighting rules. Collection  
 Each collection item is represented by \<word-coloring /> element with the following attributes:  
   * _backgroundColor_ - Background color. Names are identical with KnownColor enum extended with Empty value which means that background color won't be changed. Default: Empty
