@@ -17,7 +17,7 @@ Read more about using the [Configuration File](https://github.com/NLog/NLog/wiki
 ## Parameters
 ### General Options
 _name_ - Name of the target.
-###Layout Options
+### Layout Options
 _layout_ - Layout used to format log messages. [Layout](Data-types) Required. Default: 
 `${longdate}|${level:uppercase=true}|${logger}|${message}`
 ### Form Options
