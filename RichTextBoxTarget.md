@@ -109,13 +109,14 @@ _useDefaultRowColoringRules_ - Indicates whether to use default coloring rules. 
 
 Default Rules: 
 
-- Fatal: text White background Red, Bold
-- Error: text Red, Bold & Italic
-- Warn: text Orange,  Underline
-- Info: text Black
-- Debug: text Gray
-- Trace: text DarkGray, Empty, Italic
+- Trace: DarkGray & italic text
+- Debug: Gray text
+- Info: Black text 
+- Warn: Orange and underlined text
+- Error: Red text, bold & italic
+- Fatal: White & bold text with red background 
 
+![image](https://user-images.githubusercontent.com/5808377/103383483-2698f980-4af3-11eb-86d8-0e7ff0ec034e.png)
 
 
 
