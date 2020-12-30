@@ -105,7 +105,19 @@ _text_ - Text to be matched. You must specify either text or regex.
 
 _wholeWords_ - Indicates whether to match whole words only. Boolean Default: False
 
-_useDefaultRowColoringRules_ - Indicates whether to use default coloring rules.Boolean Default: False
+_useDefaultRowColoringRules_ - Indicates whether to use default coloring rules. Boolean Default: `False`
+
+Default Rules: 
+
+- Fatal: text White background Red, Bold
+- Error: text Red, Bold & Italic
+- Warn: text Orange,  Underline
+- Info: text Black
+- Debug: text Gray
+- Trace: text DarkGray, Empty, Italic
+
+
+
 
 _rowColoringRules_ - The row coloring rules. Collection  
 Each collection item is represented by \<row-coloring /> element with the following attributes:  
