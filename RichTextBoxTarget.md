@@ -1,6 +1,6 @@
 Log text a Rich Text Box control in an existing or new form. 
 
-Supported in .NET, .NET Core 3.1 and .NET 5
+Supported in .NET, .NET Core 3.1 and .NET 5 - Windows only
 
 ## Configuration Syntax
 
