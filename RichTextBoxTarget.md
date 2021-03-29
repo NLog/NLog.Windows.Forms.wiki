@@ -1,6 +1,6 @@
 Log text a Rich Text Box control in an existing or new form. 
 
-Supported in .NET
+Supported in .NET, .NET Core 3.1 and .NET 5
 
 ## Configuration Syntax
 
@@ -50,7 +50,7 @@ _layout_ - Layout used to format log messages. Required. Default: `${longdate}|$
 
 _supportLinks_ - Indicates whether results of [`${rtb-link}`](https://github.com/NLog/NLog.Windows.Forms/wiki/RTB-Link-Layout-Renderer) layout renderer would work as links (introduced in NLog.Windows.Forms 4.2). Default: `false`.  
 Set to `true` and use `${rtb-link}` layout renderer to add links to log messages in the attached control. Setup link click handler via `RichTextBoxTarget.LinkClicked` event. Use `RichTextBoxTarget.GetTargetByControl(RichTextBox control)` static method to access a target attached to a specific RichTextBox control.  
-_Note that setting_ `supportLinks` _to_ `true` _would set target control's_ [`DetectUrls`](https://msdn.microsoft.com/en-us/library/system.windows.forms.richtextbox.detecturls(v=vs.110).aspx) _property to_ `false`.
+_Note that setting_ `supportLinks` _to_ `true` _would set target control's_ [`DetectUrls`](https://msdn.microsoft.com/en-us/library/system.windows.forms.richtextbox.detecturls(v=vs.110).aspx) _property to_ `false`. Not Supported in .NET Core 3.1. Supported in .NET Framework and .NET 5
 
 ### Form Options
 _height_ - Initial height of the form with rich text box.  
