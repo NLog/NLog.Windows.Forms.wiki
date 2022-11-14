@@ -1,6 +1,7 @@
 Logs text to Windows.Forms.Control.Text property control of specified Name. 
 
-Supported in .NET
+> Platforms Supported: **.NetFramework + NETCore3.1 + NET5.0** - Requires nuget-package [NLog.Windows.Forms](https://www.nuget.org/packages/NLog.Windows.Forms/)
+
 ## Configuration Syntax
 ```xml
 <targets>
