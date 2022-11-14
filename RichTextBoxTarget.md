@@ -1,6 +1,6 @@
 Log text a Rich Text Box control in an existing or new form. 
 
-Supported in .NET, .NET Core 3.1 and .NET 5 - Windows only
+> Platforms Supported: **.NetFramework + NETCore3.1 + NET5.0** - Requires nuget-package [NLog.Windows.Forms](https://www.nuget.org/packages/NLog.Windows.Forms/)
 
 ## Configuration Syntax
 
