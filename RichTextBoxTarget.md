@@ -22,19 +22,12 @@ Log text a Rich Text Box control in an existing or new form.
           messageRetention="Enum"
           supportLinks="Boolean">
 
-<!-- repeated word-colorings -->
-    <word-coloring backgroundColor="String" 
-                   fontColor="String" ignoreCase="Boolean"
-                   regex="String" 
-                   style="Enum" 
-                   text="String"
-                   wholeWords="Boolean"/>
+    <word-coloring backgroundColor="String" fontColor="String" style="Enum" 
+                   text="String" ignoreCase="Boolean" wholeWords="Boolean"
+                   regex="String" /> <!-- repeated word-colorings -->
 
-<!-- repeated row-colorings-->
-    <row-coloring backgroundColor="String" 
-                  condition="Condition" 
-                 fontColor="String"
-                 style="Enum"/>
+    <row-coloring backgroundColor="String" fontColor="String" style="Enum"
+                  condition="Condition" /> <!-- repeated row-colorings-->
   </target>
 </targets>
 ```
