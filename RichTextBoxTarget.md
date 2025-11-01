@@ -38,7 +38,7 @@ Read more about using the [Configuration File](https://github.com/NLog/NLog/wiki
 ### General Options
 _name_ - Name of the target.
 ### Layout Options
-_layout_ - Layout used to format log messages. Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message}`
+_layout_ - Layout used to format log messages. Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message:withexception=true}`
 
 _supportLinks_ - Indicates whether results of [`${rtb-link}`](https://github.com/NLog/NLog.Windows.Forms/wiki/RTB-Link-Layout-Renderer) layout renderer would work as links (introduced in NLog.Windows.Forms 4.2). Default: `false`.  
 Set to `true` and use `${rtb-link}` layout renderer to add links to log messages in the attached control. Setup link click handler via `RichTextBoxTarget.LinkClicked` event. Use `RichTextBoxTarget.GetTargetByControl(RichTextBox control)` static method to access a target attached to a specific RichTextBox control.  
