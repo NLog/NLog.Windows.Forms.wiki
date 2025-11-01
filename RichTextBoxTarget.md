@@ -20,8 +20,7 @@ Log text a Rich Text Box control in an existing or new form.
           useDefaultRowColoringRules="Boolean"
           allowAccessoryFormCreation="Boolean"
           messageRetention="Enum"
-          supportLinks="Boolean"
->
+          supportLinks="Boolean">
 
 <!-- repeated word-colorings -->
     <word-coloring backgroundColor="String" 
