@@ -105,7 +105,7 @@ Each collection item is represented by \<word-coloring /> element with the follo
     * Italic -
     * Regular -
     * Strikeout -
-    * Underline -
+    * Underline - Possible values are the same as in FontStyle enum in System.Drawing
 
 ![image](https://user-images.githubusercontent.com/5808377/103383483-2698f980-4af3-11eb-86d8-0e7ff0ec034e.png)
 
