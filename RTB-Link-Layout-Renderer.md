@@ -19,4 +19,4 @@ See also [NLog.Windows.Forms 4.2 - Release Notes](https://nlog-project.org/2015/
 
 ![alt](https://cloud.githubusercontent.com/assets/2208971/11904732/307d2e78-a5d3-11e5-9943-be6871dd9fac.png)
 
-The current implementation is not optimal, since modifies and stores additional data in the LogEventInfo.Properties dictionary, thus causing unexpected side-effects when using structured logging.
+The current implementation is not optimal, since modifies and stores additional data in the LogEventInfo.Properties dictionary (LogEventInfo should be immutable), thus causing unexpected side-effects when using structured logging.
