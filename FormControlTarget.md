@@ -1,6 +1,6 @@
 Logs text to Windows.Forms.Control.Text property control of specified Name. 
 
-> Platforms Supported: **.NetFramework + .NetCore3.1 + NET6.0 + NET8.0** - Requires nuget-package [NLog.Windows.Forms](https://www.nuget.org/packages/NLog.Windows.Forms/)
+> Platforms Supported: **All** - Requires nuget-package [NLog.Windows.Forms](https://www.nuget.org/packages/NLog.Windows.Forms/)
 
 ## Configuration Syntax
 ```xml
@@ -10,22 +10,25 @@ Logs text to Windows.Forms.Control.Text property control of specified Name.
           layout="Layout"
           append="Boolean"
           reverseOrder="Boolean"
-          controlName="String"
-          formName="String" />
+          controlName="Layout"
+          formName="Layout" />
 </targets>
 ```
 Read more about using the [Configuration File](https://github.com/NLog/NLog/wiki/Configuration-file).
+
 ## Parameters
 ### General Options
-_name_ - Name of the target.
+* **name** - Name of the target.
+
 ### Layout Options
-_layout_ - Layout used to format log messages. [Layout](Data-types) Required. Default: 
-`${longdate}|${level:uppercase=true}|${logger}|${message}`
+
+* **layout** - Layout used to format log messages. [Layout](Data-types) Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message:withexception=true}`
+
 ### Form Options
-_append_ - Indicates whether log text should be appended to the text of the control instead of overwriting it. [Boolean](Data-types) Default: True
+* **append** - Indicates whether log text should be appended to the text of the control instead of overwriting it. [Boolean](Data-types) Default: True
 
-_reverseOrder_ - Indicates whether log text should be appended or prepended. [Boolean](Data-types) Default: False
+* **reverseOrder** - Indicates whether log text should be appended or prepended. [Boolean](Data-types) Default: False
 
-_controlName_ - Name of control to which NLog will log write log text. Required.
+* **controlName** - Name of control to which NLog will log write log text. [Layout](Data-types) Required.
 
-_formName_ - Name of the Form on which the control is located.
+* **formName** - Name of the Form on which the control is located. [Layout](Data-types) Required.
