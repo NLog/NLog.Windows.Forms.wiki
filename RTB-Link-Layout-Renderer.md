@@ -4,11 +4,11 @@ Requires setting `supportLink` parameter of the target to `true`. Available sinc
 
 > Platforms Supported: **All** - Requires nuget-package [NLog.Windows.Forms](https://www.nuget.org/packages/NLog.Windows.Forms/)
 
-##Configuration Syntax
+## Configuration Syntax
 ```
 ${rtb-link:inner=Layout}
 ```
 
-##Parameters
-###Transformation Options
+## Parameters
+
 * _inner_ - Wrapped layout. [Layout](Data-types)
