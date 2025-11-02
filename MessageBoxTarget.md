@@ -12,10 +12,10 @@ Pops up log messages as message boxes.
 ## Parameters
 
 ### General Options
-- _name_ - Name of the target.
+- **name** - Name of the target.
 
 ### Layout Options
-- _layout_ - Layout used to format log messages. [Layout](Data-types) Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message:withexception=true}`
+- **layout** - Layout used to format log messages. [Layout](Data-types) Required. Default: `${longdate}|${level:uppercase=true}|${logger}|${message:withexception=true}`
 
 ### UI Options
-- _caption_ - Message box title. [Layout](Data-types)
+- **caption** - Message box title. [Layout](Data-types)
