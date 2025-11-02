@@ -2,7 +2,7 @@ Converts the result of another layout output into a clickable link in the [RichT
 
 Requires setting `supportLink` parameter of the target to `true`. Available since NLog.Windows.Forms 4.2.
 
-Supported in .NET Framework and .NET 5 - Windows only. Not supported in .NET Core 
+> Platforms Supported: **All** - Requires nuget-package [NLog.Windows.Forms](https://www.nuget.org/packages/NLog.Windows.Forms/)
 
 ##Configuration Syntax
 ```
