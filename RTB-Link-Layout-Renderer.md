@@ -11,4 +11,4 @@ ${rtb-link:inner=Layout}
 
 ##Parameters
 ###Transformation Options
-* _inner_ - Wrapped layout. Layout
+* _inner_ - Wrapped layout. [Layout](Data-types)
