@@ -8,6 +8,7 @@ Pops up log messages as message boxes.
   <target xsi:type="MessageBox" name="String" layout="Layout" caption="Layout" />
 </targets>
 ```
+Read more about using the [Configuration File](https://github.com/NLog/NLog/wiki/Configuration-file).
 
 ## Parameters
 
