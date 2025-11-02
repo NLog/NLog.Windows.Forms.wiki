@@ -129,6 +129,6 @@ When application logging-thread writes to the RichTextBox, then it must post a m
 
 NLog.Windows.Forms ver 6.0.3 adds support for batch-writing, so instead of posting a message to application message-pump for each LogEvent, then it will post a batch of LogEvents. This requires that RichTextBox-Target is wrapped in [AsyncWrapper-Target](https://github.com/nlog/NLog/wiki/AsyncWrapper-target) (Ex. `<targets async="true">`).
 
-If the application logger-thread is so busy that batch-writing is not enough, then one can also use these options to throttle the [AsyncWrapper-Target](https://github.com/nlog/NLog/wiki/AsyncWrapper-target):
+If the application logger-thread is so busy that batch-writing also cannot handle it, then one can also use these options to throttle the [AsyncWrapper-Target](https://github.com/nlog/NLog/wiki/AsyncWrapper-target):
 - `FullBatchSizeWriteLimit`= 1 (Ensure the background-writer-thread must reschedule before writing next batch)
 - `TimeToSleepBetweenBatches` = 50 (How many milliseconds before background-writer-thread can reschedule)
