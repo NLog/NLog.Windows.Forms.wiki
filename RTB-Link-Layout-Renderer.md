@@ -12,3 +12,9 @@ ${rtb-link:inner=Layout}
 ## Parameters
 
 * _inner_ - Wrapped layout. [Layout](Data-types)
+
+## Notes
+
+Not well implemented, since modifies and stores additional data in the LogEventInfo.Properties dictionary, thus causing unexpected side-effects for uses that depend on structured logging.
+
+![alt](https://cloud.githubusercontent.com/assets/2208971/11904732/307d2e78-a5d3-11e5-9943-be6871dd9fac.png)
