@@ -125,7 +125,7 @@ Each collection item is represented by \<row-coloring /> element with the follow
     Possible values are the same as in FontStyle enum in System.Drawing
 
 ## Performance and application unresponsive
-When application logging-thread writes to the RichTextBox, then it must post a message to the application message-pump, so the GUI-thread can update the RichTextBox. If the application logger-thread is very busy then it will fill up the application message-pump, and the entire application will hang or become unresponsive.
+When an application-thread is logging to the RichTextBox, then it must post a message to the application message-pump, so the GUI-thread can update the RichTextBox. If the application-thread is logging frequently then it will fill up the application message-pump, and the entire application will hang or become unresponsive.
 
 NLog.Windows.Forms ver 6.0.3 adds support for batch-writing, so instead of posting a message to application message-pump for each LogEvent, then it will post a batch of LogEvents. This requires that RichTextBox-Target is wrapped in [AsyncWrapper-Target](https://github.com/nlog/NLog/wiki/AsyncWrapper-target) (Ex. `<targets async="true">`).
 
