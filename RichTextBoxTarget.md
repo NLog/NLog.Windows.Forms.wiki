@@ -131,4 +131,4 @@ NLog.Windows.Forms ver 6.0.3 adds support for batch-writing, so instead of posti
 
 If the application-thread is logging so frequently that batch-writing also fails to protect the application message-pump, then one can also use these options to throttle the [AsyncWrapper-Target](https://github.com/nlog/NLog/wiki/AsyncWrapper-target):
 - `FullBatchSizeWriteLimit`= 1 (Ensure the background-writer-thread must reschedule before writing next batch)
-- `TimeToSleepBetweenBatches` = 50 (How many milliseconds before background-writer-thread can reschedule)
+- `TimeToSleepBetweenBatches` = 50 (How many milliseconds delay before background-writer-thread writes each batch)
